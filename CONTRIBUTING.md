@@ -9,6 +9,15 @@ docker compose -f deploy/docker-compose.dev.yml up -d
 mvn test
 ```
 
+## 分支与合并规则
+
+- `main` 是稳定主分支，不接受直接推送。
+- 外部贡献者请 fork 后提交 Pull Request。
+- 仓库协作者请从 `main` 拉出功能分支，例如 `feature/cleaning-rule`、`fix/kafka-retry`。
+- 所有代码变更必须通过 Pull Request 合并到 `main`。
+- Pull Request 合并前至少需要完成一次代码审查，并通过基础测试。
+- 紧急修复也应走 Pull Request 流程，避免直接修改 `main`。
+
 提交 PR 前请至少运行：
 
 ```bash
@@ -31,4 +40,3 @@ mvn test
 - 复现步骤。
 - 期望结果和实际结果。
 - 相关日志。
-

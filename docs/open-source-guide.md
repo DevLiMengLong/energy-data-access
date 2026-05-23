@@ -33,8 +33,11 @@ Energy Data Access
 ## 分支建议
 
 - `main`：稳定可运行版本。
+- `main` 不允许直接推送，所有变更通过 Pull Request 合并。
 - 功能开发建议从 `main` 拉出 feature 分支。
+- 外部贡献者建议 fork 仓库后提交 Pull Request。
 - PR 中请说明变更内容、验证方式和兼容性影响。
+- 仓库维护者应在 GitHub 和 Gitee 均开启 `main` 分支保护，要求 Pull Request 审查后才能合并。
 
 ## 提交规范建议
 
@@ -57,4 +60,3 @@ test: add cleaning anomaly tests
 - 监控告警。
 - 数据备份和恢复策略。
 - 压测和容量规划。
-
