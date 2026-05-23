@@ -4,6 +4,14 @@
 
 当前版本更偏向“可运行的工程骨架 + 典型链路实现”，适合二次开发、方案验证和中小规模试点环境。
 
+## 交流学习
+
+欢迎关注工业数采、能源管理、碳管理、微网等方向的开发者、架构师、业务专家一起交流学习。这里既有技术大牛，也有业务专家，适合讨论工程实现、行业场景、产品设计和落地经验。
+
+扫码添加微信，备注 `energy-data-access` 或 `工业数采`。
+
+<img src="docs/assets/wechat-contact.jpg" alt="微信交流二维码" width="360">
+
 ## 主要能力
 
 - 统一协议接入：支持外部 HTTP、外部 MQTT、外部 Kafka 三种入口。
@@ -205,4 +213,3 @@ MQTT_HOST=127.0.0.1 MQTT_PORT=1884 scripts/mqtt_sustained_load.sh
 ## 开源协议
 
 本项目使用 MIT License，详见 [LICENSE](LICENSE)。
-
